@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.birdieapi.com/v1/<tool>, JSON in
 ## BirdieAPI at a glance
 
 - Golf data and odds API: PGA Tour data from 2001: leaderboards, holes, courses, ratings, par-3/4/5 splits, major winner odds.
-- 15 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
+- 16 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.birdieapi.com/mcp?key=YOUR_API_KEY (or the key in an `x-api-key` header; Claude and ChatGPT connect with a sign-in instead)
 - REST: POST https://mcp.birdieapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -44,7 +44,7 @@ Every tool works the same way: POST https://mcp.birdieapi.com/v1/<tool>, JSON in
 
 | Credits | Tools |
 | --- | --- |
-| 1 | list_tournaments, search_players, get_schedule |
+| 1 | list_tournaments, search_players, get_schedule, get_data_status |
 | 2 | get_leaderboard, get_scorecard, get_course, get_ratings |
 | 5 | get_player, get_player_results, get_player_stats, get_course_history, get_head_to_head, get_leaders, get_winner_odds |
 | 10 | get_tournament_forecast |
@@ -188,7 +188,7 @@ See [`examples/README.md`](examples/README.md) for details. Get a free key (500 
 - **Google Sheets:** `=SDHQ("birdieapi","list_tournaments")` fills a live table: https://sportsdatahq.com/sheets?utm_source=github&utm_medium=readme&utm_campaign=birdieapi-mcp
 - **REST:** `POST https://mcp.birdieapi.com/v1/<tool>` with an `x-api-key` header: https://birdieapi.com/docs?utm_source=github&utm_medium=readme&utm_campaign=birdieapi-mcp
 
-## Tools (15)
+## Tools (16)
 
 Every tool with its credit cost is in the table near the top of this README. The descriptions below cover most of them.
 
@@ -208,6 +208,7 @@ Every tool with its credit cost is in the table near the top of this README. The
 | `get_head_to_head` | Two players' finishes and rounds in every tournament they both played |
 | `get_leaders` | Season leaders for any stat we compute or keep |
 | `get_winner_odds` | The four majors' winner prices by sportsbook before the first round: opening and latest, with implied probability |
+| `get_data_status` | How fresh each dataset is: last updated, update cadence and status |
 
 Leagues: golf (default, PGA Tour), lpga, liv, dpwt, kornferry (pass `league` to any tool; omit it for the PGA Tour).
 
