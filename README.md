@@ -44,8 +44,8 @@ Every tool works the same way: POST https://mcp.birdieapi.com/v1/<tool>, JSON in
 
 | Credits | Tools |
 | --- | --- |
-| 1 | list_tournaments, search_players, get_schedule, get_data_status |
-| 2 | get_leaderboard, get_scorecard, get_course, get_ratings |
+| 1 | list_tournaments, get_schedule, search_players, get_data_status |
+| 2 | get_leaderboard, get_course, get_scorecard, get_ratings |
 | 5 | get_player, get_player_results, get_player_stats, get_course_history, get_head_to_head, get_leaders, get_winner_odds |
 | 10 | get_tournament_forecast |
 
