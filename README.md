@@ -33,7 +33,7 @@ Every tool works the same way: POST https://mcp.birdieapi.com/v1/<tool>, JSON in
 ## BirdieAPI at a glance
 
 - Golf data and odds API: PGA Tour data from 2001: leaderboards, holes, courses, ratings, par-3/4/5 splits, major winner odds.
-- 16 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
+- 17 tools, every one on the free plan. Each call costs 1 to 10 credits; the table below has every price.
 - Free: 500 credits every month, no card. Plans: Starter $19/month (10,000 credits), Pro $49/month (30,000 credits), Scale $149/month (125,000 credits), Business $299/month (300,000 credits). Top-ups: 400 credits per $1, from $5.
 - MCP server: https://mcp.birdieapi.com/mcp (sign in when your client asks; no key needed)
 - REST: POST https://mcp.birdieapi.com/v1/<tool> with your key in an `x-api-key` header and the arguments as a JSON body.
@@ -47,7 +47,7 @@ Every tool works the same way: POST https://mcp.birdieapi.com/v1/<tool>, JSON in
 | 1 | list_tournaments, get_schedule, search_players, get_data_status |
 | 2 | get_leaderboard, get_course, get_scorecard, get_ratings |
 | 5 | get_player, get_player_results, get_player_stats, get_course_history, get_head_to_head, get_leaders, get_winner_odds |
-| 10 | get_tournament_forecast |
+| 10 | get_tournament_forecast, get_slate |
 
 ```
 You:    "How did Scottie Scheffler score on each hole of the 2025 Masters?"
